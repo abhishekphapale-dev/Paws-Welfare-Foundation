@@ -1,4 +1,4 @@
-# Paws & Hearts – Animal Charity Website
+# Paws Welfare Foundation – Animal Charity Website
 
 Frontend Web Development Project
 
@@ -25,4 +25,4 @@ animal-charity-website/
 - js/donation.js
 - js/main.js
 - assets/
-2026 Paws & Hearts Animal Charity. All rights reserved. Made by Abhishek Phapale ❤️
+2026 Paws Welfare Foundation, Animal Charity. All rights reserved. Made by Abhishek Phapale ❤️
